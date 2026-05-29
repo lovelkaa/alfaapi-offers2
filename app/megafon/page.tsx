@@ -37,14 +37,14 @@ const productCards = [
     benefit: "Выгода 10 000 ₽",
     price: "54 999 ₽",
     oldPrice: "64 999",
-    image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/galaxy-a57-2.png",
   },
   {
     title: "Смартфон Samsung Galaxy S26 12/256ГБ...",
     benefit: "Выгода 6 000 ₽",
     price: "74 999 ₽",
     oldPrice: "84 999",
-    image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/galaxy-a57-3.png",
   },
   {
     title: "Смартфон Samsung Galaxy A57 8/256ГБ...",
@@ -63,7 +63,7 @@ const productCards = [
     benefit: "-4 000 ₽ со связью",
     price: "38 999 ₽",
     oldPrice: "40 999",
-    image: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/realme-16-pro.png",
   },
 ];
 
@@ -73,21 +73,21 @@ const hitProducts = [
     price: "27 299 ₽",
     oldPrice: "40 999",
     monthly: "1 137 ₽ x 24 мес",
-    image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500&h=500&fit=crop",
+    image: "/megafon-alfa/products/iphone-17e.png",
   },
   {
     title: "Смартфон HONOR 400 Pro 12/512ГБ Серый EAC",
     price: "49 299 ₽",
     oldPrice: "69 999",
     monthly: "2 055 ₽ x 24 мес",
-    image: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=500&h=500&fit=crop",
+    image: "/megafon-alfa/products/galaxy-a57-2.png",
   },
   {
     title: "Смартфон Samsung Galaxy A57 8/256ГБ",
     price: "37 999 ₽",
     oldPrice: "49 999",
     monthly: "1 583 ₽ x 24 мес",
-    image: "https://images.unsplash.com/photo-1721332155637-8b339526cf4c?w=500&h=500&fit=crop",
+    image: "/megafon-alfa/products/galaxy-a57-1.png",
   },
 ];
 

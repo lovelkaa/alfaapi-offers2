@@ -10,25 +10,25 @@ const productCards = [
   {
     title: "iPhone 16 Pro",
     subtitle: "от 10 999 ₽/мес",
-    image: "https://images.unsplash.com/photo-1721332155637-8b339526cf4c?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/iphone-17e.png",
     label: "Смартфоны",
   },
   {
     title: "Samsung Galaxy S25",
     subtitle: "скидка до 18%",
-    image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/galaxy-a57-1.png",
     label: "Хит",
   },
   {
     title: "Apple Watch",
     subtitle: "выгодно с картой",
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/realme-16-pro.png",
     label: "Гаджеты",
   },
   {
     title: "Наушники JBL",
     subtitle: "кешбэк за аксессуары",
-    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop",
+    image: "/megafon-alfa/products/galaxy-a57-2.png",
     label: "Аксессуары",
   },
 ];
