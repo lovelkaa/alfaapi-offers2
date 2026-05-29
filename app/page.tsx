@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { ArrowRight, Sparkles, ShoppingBag, Utensils } from "lucide-react";
+import { ArrowRight, Sparkles, ShoppingBag, Smartphone, Utensils } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export default function DevelopersPortal() {
@@ -59,7 +59,7 @@ export default function DevelopersPortal() {
               <div className="max-w-sm relative z-20">
                 <h2 className="text-3xl md:text-4xl font-bold text-white mb-3 md:mb-4">Дебетовая анкета</h2>
                 <p className="text-gray-300 text-sm md:text-base leading-relaxed mb-6 md:mb-8 font-medium">
-                  Сделайте вашего клиента клиентом Альфа-Банка в пару кликов и повышайте свой средний чек
+                  Сделайте вашего клиента клиентом <span className="whitespace-nowrap">Альфа-Банка</span> в пару кликов и повышайте свой средний чек
                 </p>
 
                 <button
@@ -100,7 +100,7 @@ export default function DevelopersPortal() {
                           </div>
                         </div>
                         <h4 className="text-lg md:text-xl font-bold text-white mb-2 relative z-10 group-hover/demo:text-[#DCFF00] mt-auto">Золотое Яблоко</h4>
-                        <p className="text-[11px] md:text-xs text-gray-400 relative z-10 leading-relaxed font-medium">Интеграция кэшбэка и формы заявки на карту в интерфейс магазина.</p>
+                        <p className="text-[11px] md:text-xs text-gray-400 relative z-10 leading-relaxed font-medium">Интеграция кэшбэка и формы заявки на карту <br />в интерфейс магазина.</p>
                       </Link>
 
                       <Link
@@ -117,7 +117,24 @@ export default function DevelopersPortal() {
                           </div>
                         </div>
                         <h4 className="text-lg md:text-xl font-bold text-white mb-2 relative z-10 group-hover/demo:text-[#FF7A00] mt-auto">Вкусно — и точка</h4>
-                        <p className="text-[11px] md:text-xs text-gray-400 relative z-10 leading-relaxed font-medium">Интеграция кэшбэка и формы заявки на карту в интерфейс ресторана быстрого питания.</p>
+                        <p className="text-[11px] md:text-xs text-gray-400 relative z-10 leading-relaxed font-medium">Интеграция кэшбэка и формы заявки на карту <br />в интерфейс ресторана быстрого питания.</p>
+                      </Link>
+
+                      <Link
+                        href="/megafon/promo"
+                        className="group/demo relative flex flex-col p-5 rounded-2xl bg-[#1a1a1a]/60 border border-white/10 hover:border-[#00B956]/50 hover:bg-[#1a1a1a] transition-colors duration-300 overflow-hidden h-full"
+                      >
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#00B956]/5 to-transparent opacity-0 group-hover/demo:opacity-100 transition-opacity duration-300" />
+                        <div className="flex items-center justify-between mb-3 relative z-10">
+                          <span className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#00B956] bg-[#00B956]/10 px-2.5 py-1 rounded-md">
+                            <Smartphone className="w-3 h-3" /> Mobile / Digital Services
+                          </span>
+                          <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center">
+                            <ArrowRight className="w-4 h-4 text-gray-400 group-hover/demo:text-[#00B956] group-hover/demo:-rotate-45 transition-transform duration-300 transform-gpu" />
+                          </div>
+                        </div>
+                        <h4 className="text-lg md:text-xl font-bold text-white mb-2 relative z-10 group-hover/demo:text-[#00B956] mt-auto">Мегафон</h4>
+                        <p className="text-[11px] md:text-xs text-gray-400 relative z-10 leading-relaxed font-medium">Интеграция кэшбэка и формы заявки на карту <br />в интерфейс мобильного оператора.</p>
                       </Link>
                     </div>
                   </div>
